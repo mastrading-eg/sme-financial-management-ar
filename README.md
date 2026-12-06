@@ -4,7 +4,9 @@
 
 **محمد أحمد سعيد حسن** — CMA، زميل معهد المحاسبين الإداريين الأمريكي — **MAS Trading**
 
-📘 85 صفحة · 21 فصلًا + 4 ملاحق · الطبعة الأولى، ديسمبر 2026 · PDF عربي (RTL)
+📘 87 صفحة · 21 فصلًا + 4 ملاحق · الطبعة الأولى، ديسمبر 2026 · PDF عربي (RTL)
+
+**هذا المستودع يحتوي عينة مجانية من 10 صفحات.** النسخة الكاملة (87 صفحة) بـ **5 دولار** على المتجر: **https://payhip.com/b/sSVWF**
 
 ---
 
@@ -20,7 +22,7 @@
 - قراءة قوائم المالية كمدير: ما الذي يعنيه كل سطر في قرارك، لا في التقرير.
 - الميزانية السنوية وتوقع التدفق النقدي 13 أسبوعًا.
 - إدارة رأس المال العامل: النقد، الذمم، المخزون — ومتى يخنق النمو منشأتك.
-- تكلفة التمويل ومصادره، وصيغ التمويل المصرفي وكيف تقارنها بعرضين.
+- التمويل بمرابحة وإجارة ومشاركة بمبلغ ثابت معلوم، بلا فوائد، وكيف تقارن عرضين للتمويل.
 - نقطة التعادل والتسعير، والهامش الحقيقي بعد كل التكاليف.
 - قرارات الاستثمار، وإدارة المخاطر المالية، ولوحة المؤشرات والاجتماع المالي الشهري.
 - إدارة التكاليف بلا إضعاف المنشأة، والأرباح والتوزيعات وبناء الاحتياطي.
@@ -39,19 +41,19 @@
 | 6 | نقطة التعادل والتسعير | 25 |
 | 7 | قرارات الاستثمار | 28 |
 | 8 | إدارة المخاطر المالية | 31 |
-| 9 | لوحة المؤشرات والاجتماع المالي الشهري | 34 |
-| 10 | البنك والمستثمر والخطة المالية | 38 |
-| 11 | حالة متكاملة: سنة كاملة من القرارات | 42 |
-| 12 | إدارة التكاليف وخفضها بلا إضعاف | 46 |
-| 13 | الأرباح والتوزيعات وبناء الاحتياطي | 49 |
-| 14 | النماذج المالية في إكسل: بناء نظيف | 52 |
-| 15 | الرقابة الداخلية وحماية النقد | 56 |
-| 16 | خطة تسعين يومًا لتطبيق ما في الكتاب | 59 |
-| 17 | صيغ التمويل المصرفي وكيف تقارنها | 63 |
-| 18 | قراءة أرقام المنافس والسوق | 66 |
-| 19 | إدارة الموردين وشروط الدفع | 68 |
-| 20 | أسئلة مالية شائعة بإجابات محسوبة | 70 |
-| 21 | أخطاء مالية كلفت منشآت صغيرة كثيرًا | 73 |
+| 9 | لوحة المؤشرات والاجتماع المالي الشهري | 35 |
+| 10 | البنك والمستثمر والخطة المالية | 39 |
+| 11 | حالة متكاملة: سنة كاملة من القرارات | 43 |
+| 12 | إدارة التكاليف وخفضها بلا إضعاف | 47 |
+| 13 | الأرباح والتوزيعات وبناء الاحتياطي | 50 |
+| 14 | النماذج المالية في إكسل: بناء نظيف | 53 |
+| 15 | الرقابة الداخلية وحماية النقد | 57 |
+| 16 | خطة تسعين يومًا لتطبيق ما في الكتاب | 60 |
+| 17 | صيغ التمويل المصرفي وكيف تقارنها | 64 |
+| 18 | قراءة أرقام المنافس والسوق | 68 |
+| 19 | إدارة الموردين وشروط الدفع | 70 |
+| 20 | أسئلة مالية شائعة بإجابات محسوبة | 72 |
+| 21 | أخطاء مالية كلفت منشآت صغيرة كثيرًا | 75 |
 
 **الملاحق:** أ) المصادر الرسمية وتاريخ الاطلاع · ب) قاموس المصطلحات المالية · ج) نماذج جاهزة للتعبئة (12 نموذجًا: توقع نقد، أعمار ذمم، مقارنة عروض تمويل، نموذج قرار مالي…) · د) قوائم التحقق المجمّعة (شهريًا / ربع سنويًا / سنويًا / قبل أي قرار كبير)
 
@@ -62,10 +64,15 @@
 - محاسب يريد أن ينتقل من تسجيل ما حدث إلى قرار ما سيحدث.
 - من يجهّز ملفًا ماليًا لبنك أو مستثمر أو صندوق دعم.
 
-## تحميل الكتاب
+## تحميل العينة المجانية
 
-- النسخة الكاملة (PDF) داخل هذا المستودع: [`financial-management-for-smes-ar.pdf`](./financial-management-for-smes-ar.pdf)
-- نسخة المتجر (تحديثات مستقبلية): **https://payhip.com/b/sSVWF**
+عينة من 10 صفحات (الغلاف، الفهرس، نماذج من الفصول، ونماذج جاهزة من الملاحق) داخل هذا المستودع:
+[`sample-10-pages.pdf`](./sample-10-pages.pdf)
+
+## الكتاب الكامل
+
+النسخة الكاملة 87 صفحة (21 فصلًا + 4 ملاحق) بـ **5 دولار**:
+**https://payhip.com/b/sSVWF**
 
 ## عن المؤلف
 
@@ -77,15 +84,15 @@
 
 **Financial Management for Small and Medium Enterprises — From Numbers to Decisions: Cash, Funding and Profitability, with worked examples and ready-to-use forms.**
 
-An 85-page Arabic-language practitioner's guide (21 chapters + 4 appendices) by **Mohamed Ahmed Said Hassan, CMA** (Fellow of the US Institute of Management Accountants), MAS Trading.
+An 87-page Arabic-language practitioner's guide (21 chapters + 4 appendices) by **Mohamed Ahmed Said Hassan, CMA** (Fellow of the US Institute of Management Accountants), MAS Trading.
 
-Small businesses rarely fail because profit is thin. They fail because cash runs out. The book is built around one rule: every financial decision is tested by what it does to cash in the next 30, 90 and 365 days. It covers reading financial statements as a manager, the annual budget and 13-week cash forecast, working capital (cash, receivables, inventory), the cost and sources of funding, bank facility comparison, break-even and pricing, investment decisions, financial risk, the KPI dashboard and monthly financial meeting, cost control, internal controls, supplier terms, a full worked year of decisions for one company, 12 fill-in forms, and monthly/quarterly/annual checklists.
+Small businesses rarely fail because profit is thin. They fail because cash runs out. The book is built around one rule: every financial decision is tested by what it does to cash in the next 30, 90 and 365 days. It covers reading financial statements as a manager, the annual budget and 13-week cash forecast, working capital (cash, receivables, inventory), Islamic financing structures (murabaha, ijara, musharaka) with fixed agreed profit, and comparing two offers, bank facility comparison, break-even and pricing, investment decisions, financial risk, the KPI dashboard and monthly financial meeting, cost control, internal controls, supplier terms, a full worked year of decisions for one company, 12 fill-in forms, and monthly/quarterly/annual checklists.
 
-Full PDF in this repository. Store edition: https://payhip.com/b/sSVWF
+**This repository contains a free 10-page sample.** The full 87-page book is available for **$5** at https://payhip.com/b/sSVWF
 
 ---
 
 © 2026 محمد أحمد سعيد حسن / MAS Trading — جميع الحقوق محفوظة.
-الكتاب متاح للقراءة والتحميل للاستخدام الشخصي والتعليمي. لا يجوز إعادة نشره أو بيعه أو تعديله دون إذن كتابي من المؤلف.
+العينة متاحة للقراءة والتحميل للاستخدام الشخصي والتعليمي. لا يجوز إعادة نشر الكتاب أو بيعه أو تعديله دون إذن كتابي من المؤلف.
 
 **للتواصل:** +20 101 786 6411
